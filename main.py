@@ -1,3 +1,2 @@
-print('Hello, project')
-print('Версия 2')
+print('Hello, project')print('Привет из ветки main')print('Версия 2')
 print('Новая функция')
